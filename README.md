@@ -1,6 +1,6 @@
 # Anime Codex
 
-An AI desktop pet you can talk to, play with, and ask for coding help. Choose one of six built-in characters, bring your own artwork, or make an animated companion from an idea.
+An AI desktop pet you can talk to, play with, and ask for coding help. Choose one of six built-in characters, bring your own artwork, or make an animated companion from an idea!
 
 **Iroha Sakayori in motion**
 
